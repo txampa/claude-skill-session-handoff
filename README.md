@@ -77,4 +77,4 @@ Claude reviews the **full conversation** (not just the last 3 turns), pulls stat
 
 If this saved you one re-explanation, star the repo — and PRs with template improvements are welcome.
 
-Built by [@JeanOnCode](https://x.com/JeanOnCode) · MIT
+Built by [@Txampa](https://x.com/txampa) · MIT
